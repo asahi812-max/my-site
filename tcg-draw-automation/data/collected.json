@@ -1,10 +1,25 @@
 {
-  "collected_at": "2026-11-29T19:43:09.867470+00:00",
+  "collected_at": "2026-12-01T00:42:05.831013+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
   "count": 5,
   "errors": [],
   "items": [
+    {
+      "title": "ポケカ『30th CELEBRATION』フィギュア付きコレクションが本日まで抽選販売受付 ピカチュウ12種＋シークレット1種を収録 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNGxmcG1hRC1zTWloWUlKaVZGWHA0UW1oWjRYU0Z2OTFVLVNCWk5KNW9TUE9OYU1waXlLZTRJN0doWU5zSUlvSUlsQ1pSeFlTTURkWk9wZVY3bW9CMUN3WHcwTkx5b2dZVDdCXzhqbjU1V3NRci16NGlqV0hqdk0?oc=5",
+      "published": "2026-11-30T08:07:19+00:00",
+      "publisher": "Yahoo!ニュース",
+      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "応募ページ未確認",
+      "collected_at": "2026-12-01T00:42:03.820380+00:00"
+    },
     {
       "title": "『ポケカ』30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録！エディオンで「福袋セット」2種が抽選販売 - インサイド",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INm9RYWdhQzFoQkIzejRQWEZSMXRVVndwa1NrSG54bmwzRDFNeW9ZcTJsYm02dkJnSk1KUU9UMmI3aTF5dm5hempGTVBwSFVzWFQtLThXbnRZNUo1THpfcDRyaDZtUnJOaGc?oc=5",
@@ -18,7 +33,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-11-29T19:43:07.677943+00:00"
+      "collected_at": "2026-12-01T00:42:03.820380+00:00"
     },
     {
       "title": "【2026.11.24】抽選販売「ポケモンカードゲームMEGA 拡張パック二種（再販）」 - ホビーステーション",
@@ -33,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-11-29T19:43:07.677943+00:00"
+      "collected_at": "2026-12-01T00:42:03.820380+00:00"
     },
     {
       "title": "エディオン「エンタメ福袋」にポケモンカードのスペシャルセット2種！「30th CELEBRATION」を含む6BOXを抽選販売 - Excite エキサイト",
@@ -48,7 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-11-29T19:43:07.677943+00:00"
+      "collected_at": "2026-12-01T00:42:03.820380+00:00"
     },
     {
       "title": "ローソン、ポケカMEGA「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」を2026年11月25日から抽選販売スタート。再販分がLoppiにて販売 - コンビニ チェッカー",
@@ -63,22 +78,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-11-29T19:43:07.677943+00:00"
-    },
-    {
-      "title": "ポケカジラ、ポケカのメタゲーム分析と、トレカのボックス抽選一覧を無料公開。入賞デッキを揃える費用を店舗の販売価格で表示 - 川崎経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sYXBVVW9XMGlLVUc1ZklPNm1ZZUZha2dneWdkNG96VHNqbVN3SFFmcVRoSFluOU5qRTFLeTFjZGJ0T0YxSi1kSXpzcVFsNFFobHRJYmdn?oc=5",
-      "published": "2026-11-27T06:01:25+00:00",
-      "publisher": "川崎経済新聞",
-      "query": "ポケカ 抽選 札幌 店舗",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-11-29T19:43:09.487000+00:00"
+      "collected_at": "2026-12-01T00:42:03.820380+00:00"
     }
   ]
 }
