@@ -1,25 +1,10 @@
 {
-  "collected_at": "2026-12-02T09:48:59.327195+00:00",
+  "collected_at": "2026-12-03T14:10:58.700841+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 8,
+  "count": 6,
   "errors": [],
   "items": [
-    {
-      "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - リアルサウンド",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkSW5VZEQ3SXFOM0MzbnFVYmhGTzBTQ2NWb1JlYjBPV28yck5HSkxtUnlOTkc1ZlBTYzZtOGNUWUNacHdIQUFnRVFNMXg5eEVtM2VxNTdWdmpqQ3hsMVJIUNIBZkFVX3lxTE1oZDBaeDRiY1MwODVPWXZNUFRRM0FtUVE3c0g4VEFUQk10WDh1cnJjQ2VnMVNhWl9OMWtpRUhnckd4VjBUZzlUTHVveHNMZzkwQUhYQXplRHJMYm9VLWV4UUw1VkNidw?oc=5",
-      "published": "2026-12-01T11:00:29+00:00",
-      "publisher": "リアルサウンド",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
-    },
     {
       "title": "ポケカ『30th CELEBRATION』フィギュア付きコレクションが本日まで抽選販売受付 ピカチュウ12種＋シークレット1種を収録 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNGxmcG1hRC1zTWloWUlKaVZGWHA0UW1oWjRYU0Z2OTFVLVNCWk5KNW9TUE9OYU1waXlLZTRJN0doWU5zSUlvSUlsQ1pSeFlTTURkWk9wZVY3bW9CMUN3WHcwTkx5b2dZVDdCXzhqbjU1V3NRci16NGlqV0hqdk0?oc=5",
@@ -33,13 +18,13 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     },
     {
-      "title": "『ポケカ』30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録！エディオンで「福袋セット」2種が抽選販売 - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INm9RYWdhQzFoQkIzejRQWEZSMXRVVndwa1NrSG54bmwzRDFNeW9ZcTJsYm02dkJnSk1KUU9UMmI3aTF5dm5hempGTVBwSFVzWFQtLThXbnRZNUo1THpfcDRyaDZtUnJOaGc?oc=5",
-      "published": "2026-11-26T10:00:03+00:00",
-      "publisher": "インサイド",
+      "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - リアルサウンド",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkSW5VZEQ3SXFOM0MzbnFVYmhGTzBTQ2NWb1JlYjBPV28yck5HSkxtUnlOTkc1ZlBTYzZtOGNUWUNacHdIQUFnRVFNMXg5eEVtM2VxNTdWdmpqQ3hsMVJIUNIBZkFVX3lxTE1oZDBaeDRiY1MwODVPWXZNUFRRM0FtUVE3c0g4VEFUQk10WDh1cnJjQ2VnMVNhWl9OMWtpRUhnckd4VjBUZzlUTHVveHNMZzkwQUhYQXplRHJMYm9VLWV4UUw1VkNidw?oc=5",
+      "published": "2026-12-01T11:00:29+00:00",
+      "publisher": "リアルサウンド",
       "query": "\"ポケモンカード\" \"抽選販売\" 受付",
       "game": "pokemon",
       "region_priority": "地域未確認",
@@ -48,7 +33,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     },
     {
       "title": "『ポケカ』30周年記念商品が抽選販売！激レアな拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 - Yahoo!ニュース",
@@ -63,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     },
     {
       "title": "【2026.11.30】抽選販売「ポケモンカードゲームMEGA 拡張パック二種（再販）」 - ホビーステーション",
@@ -78,7 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - ライブドアニュース",
@@ -93,22 +78,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
-    },
-    {
-      "title": "エディオン「エンタメ福袋」にポケモンカードのスペシャルセット2種！「30th CELEBRATION」を含む6BOXを抽選販売 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LM2RRZFVDMzdkZXFzSjRtMXZWXzlCaU9zTGx3LWdhS1VwbW9OdGRvWl8xTUVhS0lxQTBWd2x6SEpsaktaNlRyS3dZSnQ2X3RlRFI4UUx3ckh4Y1pIT2Yyek9PV2VLVjIxOWREWmZ1NA?oc=5",
-      "published": "2026-11-26T11:12:00+00:00",
-      "publisher": "Excite エキサイト",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     },
     {
       "title": "ローソン、ポケカMEGA「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」を2026年11月25日から抽選販売スタート。再販分がLoppiにて販売 - コンビニ チェッカー",
@@ -123,7 +93,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-02T09:48:57.107153+00:00"
+      "collected_at": "2026-12-03T14:10:56.435447+00:00"
     }
   ]
 }
