@@ -1,25 +1,10 @@
 {
-  "collected_at": "2026-12-08T22:50:43.088785+00:00",
+  "collected_at": "2026-12-10T01:59:03.231746+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 11,
+  "count": 9,
   "errors": [],
   "items": [
-    {
-      "title": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中 - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabWdjWlpGNHIzaGNuS1RBYVI0TU5pTThZeVpwdGVrSkcyS3Y2akhxV3lYREhNRnJVVkNtaUZWR2dTMXZfRXZZUEQ3NGczSHNaUUcya3RsUmQ5UHBBOXR2cnc4VU1NMzVDSnc?oc=5",
-      "published": "2026-12-04T12:30:03+00:00",
-      "publisher": "インサイド",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
-    },
     {
       "title": "ポケカ『30th CELEBRATION』フィギュア付きコレクションが本日まで抽選販売受付 ピカチュウ12種＋シークレット1種を収録 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNGxmcG1hRC1zTWloWUlKaVZGWHA0UW1oWjRYU0Z2OTFVLVNCWk5KNW9TUE9OYU1waXlLZTRJN0doWU5zSUlvSUlsQ1pSeFlTTURkWk9wZVY3bW9CMUN3WHcwTkx5b2dZVDdCXzhqbjU1V3NRci16NGlqV0hqdk0?oc=5",
@@ -33,7 +18,22 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
+    },
+    {
+      "title": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中 - インサイド",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabWdjWlpGNHIzaGNuS1RBYVI0TU5pTThZeVpwdGVrSkcyS3Y2akhxV3lYREhNRnJVVkNtaUZWR2dTMXZfRXZZUEQ3NGczSHNaUUcya3RsUmQ5UHBBOXR2cnc4VU1NMzVDSnc?oc=5",
+      "published": "2026-12-04T12:30:03+00:00",
+      "publisher": "インサイド",
+      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "応募ページ未確認",
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - リアルサウンド",
@@ -48,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - 千葉テレビ放送",
@@ -63,37 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
-    },
-    {
-      "title": "『ポケカ』30周年記念商品が抽選販売！激レアな拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Lcy1NaVpxYVF6SVFyaFRwSGhhclE2UTljMS11ZGRYN0U0RVVlVTNZZkZzalJKV09vWGlaeDg5djRQRDYtNnhoUlA4aXpwNXVkZ01VVmlrZFUzTGRqWHVnbVRlcERLQUI4c0J1Y1VqbUQ0OXVsNzdMNnhvRU94QVU?oc=5",
-      "published": "2026-11-30T23:30:03+00:00",
-      "publisher": "Yahoo!ニュース",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
-    },
-    {
-      "title": "『ポケカ』30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録！エディオンで「福袋セット」2種が抽選販売 - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INm9RYWdhQzFoQkIzejRQWEZSMXRVVndwa1NrSG54bmwzRDFNeW9ZcTJsYm02dkJnSk1KUU9UMmI3aTF5dm5hempGTVBwSFVzWFQtLThXbnRZNUo1THpfcDRyaDZtUnJOaGc?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "publisher": "インサイド",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで (リアルサウンド) - Yahoo!ニュース",
@@ -108,7 +78,37 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
+    },
+    {
+      "title": "『ポケカ』30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録！エディオンで「福袋セット」2種が抽選販売 - インサイド",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INm9RYWdhQzFoQkIzejRQWEZSMXRVVndwa1NrSG54bmwzRDFNeW9ZcTJsYm02dkJnSk1KUU9UMmI3aTF5dm5hempGTVBwSFVzWFQtLThXbnRZNUo1THpfcDRyaDZtUnJOaGc?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
+      "publisher": "インサイド",
+      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "応募ページ未確認",
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
+    },
+    {
+      "title": "『ポケカ』30周年記念商品が抽選販売！激レアな拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Lcy1NaVpxYVF6SVFyaFRwSGhhclE2UTljMS11ZGRYN0U0RVVlVTNZZkZzalJKV09vWGlaeDg5djRQRDYtNnhoUlA4aXpwNXVkZ01VVmlrZFUzTGRqWHVnbVRlcERLQUI4c0J1Y1VqbUQ0OXVsNzdMNnhvRU94QVU?oc=5",
+      "published": "2026-11-30T23:30:03+00:00",
+      "publisher": "Yahoo!ニュース",
+      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "応募ページ未確認",
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - ライブドアニュース",
@@ -123,42 +123,12 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
-    },
-    {
-      "title": "ローソン、ポケカMEGA「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」を2026年11月25日から抽選販売スタート。再販分がLoppiにて販売 - コンビニ チェッカー",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JcW03bWk4bl9IdmJhRHdfaWVLVUxFb1h4MzhNNGZIU2FBUm1ibUc5cndmQXFXcUJSOTVvSUQyM0xwWmNTUW9CM0VBZU1XWmVQVjBFc09GSnM5TWFxTHc?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "publisher": "コンビニ チェッカー",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:40.729891+00:00"
-    },
-    {
-      "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HeGN0c3ZXd0prMFFXa19vbUhsUDhyZkl1M1k3Y3RCYXJNUlRCdFlmaXpyQlBBZGt3ZkhqQ0FGMWtDQm5laEttSjUyc0ZWb0NkanhmMw?oc=5",
-      "published": "2026-12-07T12:00:25+00:00",
-      "publisher": "Gamereactor",
-      "query": "\"ワンピースカード\" \"抽選販売\" 受付",
-      "game": "onepiece",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:41.709919+00:00"
+      "collected_at": "2026-12-10T01:59:01.145117+00:00"
     },
     {
       "title": "PACK SIGNAL｜ワンピースカード抽選・販売情報 (@packsignal_jp) on X - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QLW9IVThuN2k3aFJIMVMtcG9WRXdXMDZSakNQSFBEaFhDckZ1dDBySkJZU3dFUi1ma1Bn?oc=5",
-      "published": "2026-12-06T20:39:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tNU1NMXNXY0dlNEYta3VhNUZPZUdxamRxNzI4SWRaQkgtUEhHMWplbzFWVVYxdXJqQkdv?oc=5",
+      "published": "2026-12-08T17:33:05+00:00",
       "publisher": "Howl.Link",
       "query": "\"ワンピースカード\" \"抽選販売\" 受付",
       "game": "onepiece",
@@ -168,7 +138,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-08T22:50:41.709919+00:00"
+      "collected_at": "2026-12-10T01:59:02.057784+00:00"
     }
   ]
 }
