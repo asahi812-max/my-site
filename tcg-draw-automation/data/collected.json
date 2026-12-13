@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-12T04:50:18.726189+00:00",
+  "collected_at": "2026-12-13T03:35:32.082749+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 11,
+  "count": 9,
   "errors": [],
   "items": [
     {
@@ -18,7 +18,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
+      "collected_at": "2026-12-13T03:35:30.149516+00:00"
     },
     {
       "title": "ポケカ『30th CELEBRATION』フィギュア付きコレクションが本日まで抽選販売受付 ピカチュウ12種＋シークレット1種を収録 - Yahoo!ニュース",
@@ -33,7 +33,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
+      "collected_at": "2026-12-13T03:35:30.149516+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - リアルサウンド",
@@ -48,22 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
-    },
-    {
-      "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - 千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oQlBXWVFNNHZkQUdhVDN0Zi14bXZOb2ZHRTIwd3lyX3l6c2FKRHk2Y2ZEMlpXUzVaTlFSOG5GMlZoYm4xT3NIWGZCa1RLMnR1bGg0cXc5MjI1TnNiTDQ0?oc=5",
-      "published": "2026-12-02T01:56:29+00:00",
-      "publisher": "千葉テレビ放送株式会社",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
+      "collected_at": "2026-12-13T03:35:30.149516+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで (リアルサウンド) - Yahoo!ニュース",
@@ -78,22 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
-    },
-    {
-      "title": "『ポケカ』30周年記念商品が抽選販売！激レアな拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Lcy1NaVpxYVF6SVFyaFRwSGhhclE2UTljMS11ZGRYN0U0RVVlVTNZZkZzalJKV09vWGlaeDg5djRQRDYtNnhoUlA4aXpwNXVkZ01VVmlrZFUzTGRqWHVnbVRlcERLQUI4c0J1Y1VqbUQ0OXVsNzdMNnhvRU94QVU?oc=5",
-      "published": "2026-11-30T23:30:03+00:00",
-      "publisher": "Yahoo!ニュース",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
+      "collected_at": "2026-12-13T03:35:30.149516+00:00"
     },
     {
       "title": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで - ライブドアニュース",
@@ -108,7 +78,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.640930+00:00"
+      "collected_at": "2026-12-13T03:35:30.149516+00:00"
     },
     {
       "title": "ポケカ『30th CELEBRATION』フィギュア付きコレクションが本日まで抽選販売受付 ピカチュウ12種＋シークレット1種を収録 - リアルサウンド",
@@ -123,7 +93,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:16.937009+00:00"
+      "collected_at": "2026-12-13T03:35:30.434944+00:00"
     },
     {
       "title": "【ワンピカード】楽天で抽選販売中。神の支配、ヒロインズエディションvol.2、世界最強の戦士、決戦の刻。12月14日までエントリー可能 - ファミ通",
@@ -138,7 +108,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:17.486863+00:00"
+      "collected_at": "2026-12-13T03:35:30.968967+00:00"
     },
     {
       "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
@@ -153,7 +123,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:17.486863+00:00"
+      "collected_at": "2026-12-13T03:35:30.968967+00:00"
     },
     {
       "title": "PACK SIGNAL｜ワンピースカード抽選・販売情報 (@packsignal_jp) on X - Howl.Link",
@@ -168,7 +138,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-12T04:50:17.486863+00:00"
+      "collected_at": "2026-12-13T03:35:30.968967+00:00"
     }
   ]
 }
