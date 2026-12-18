@@ -1,40 +1,10 @@
 {
-  "collected_at": "2026-12-17T17:27:30.123075+00:00",
+  "collected_at": "2026-12-18T17:08:42.814305+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 5,
+  "count": 4,
   "errors": [],
   "items": [
-    {
-      "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど - ファミ通",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0Sks1b3o3eTZBMW44ZDF5aEo1a2U0VkJGNmJxR2ZFcnI1bkl6dzZzeUV6LURuOVNqbVNnRUJmeUlVV2tjdF81N1R3UXVIREJGV09tU3VKcw?oc=5",
-      "published": "2026-12-14T00:59:00+00:00",
-      "publisher": "ファミ通",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-17T17:27:27.816251+00:00"
-    },
-    {
-      "title": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中 - インサイド",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabWdjWlpGNHIzaGNuS1RBYVI0TU5pTThZeVpwdGVrSkcyS3Y2akhxV3lYREhNRnJVVkNtaUZWR2dTMXZfRXZZUEQ3NGczSHNaUUcya3RsUmQ5UHBBOXR2cnc4VU1NMzVDSnc?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "publisher": "インサイド",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-17T17:27:27.816251+00:00"
-    },
     {
       "title": "【ポケカ】楽天で抽選販売。30周年パックやスペシャルデッキセットMEGA、ハドウシーカーなど。応募期間は12月14日まで - ファミ通",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yODF3bkhzY2VMV3UwQUFyaVJRRmYzQVg3SzVJWDlwMkd0U0hnOGdYSmJzZFJLLTdLemQ1cDZvQmdPNTh5bGFTeExZWkdhNzRPblNzbnZQOA?oc=5",
@@ -48,7 +18,22 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-17T17:27:27.816251+00:00"
+      "collected_at": "2026-12-18T17:08:40.425684+00:00"
+    },
+    {
+      "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど - ファミ通",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0Sks1b3o3eTZBMW44ZDF5aEo1a2U0VkJGNmJxR2ZFcnI1bkl6dzZzeUV6LURuOVNqbVNnRUJmeUlVV2tjdF81N1R3UXVIREJGV09tU3VKcw?oc=5",
+      "published": "2026-12-13T08:00:00+00:00",
+      "publisher": "ファミ通",
+      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "応募ページ未確認",
+      "collected_at": "2026-12-18T17:08:40.425684+00:00"
     },
     {
       "title": "【ワンピカード】楽天で抽選販売中。神の支配、ヒロインズエディションvol.2、世界最強の戦士、決戦の刻。12月14日までエントリー可能 - ファミ通",
@@ -63,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-17T17:27:28.804186+00:00"
+      "collected_at": "2026-12-18T17:08:41.350330+00:00"
     },
     {
       "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
@@ -78,7 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-17T17:27:28.804186+00:00"
+      "collected_at": "2026-12-18T17:08:41.350330+00:00"
     }
   ]
 }
