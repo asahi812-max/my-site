@@ -1,10 +1,25 @@
 {
-  "collected_at": "2026-12-20T16:32:20.326784+00:00",
+  "collected_at": "2026-12-21T20:37:03.057743+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 4,
+  "count": 5,
   "errors": [],
   "items": [
+    {
+      "title": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ - カードラボ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
+      "published": "2026-12-21T10:51:45+00:00",
+      "publisher": "カードラボ",
+      "query": "ポケカ 抽選 札幌 店舗",
+      "game": "pokemon",
+      "region_priority": "地域未確認",
+      "deadline": "未確認",
+      "announce": "未確認",
+      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
+      "verification": "未確認：リンク先で現在の受付状況を確認",
+      "page_type": "公式・店舗告知候補",
+      "collected_at": "2026-12-21T20:37:02.721253+00:00"
+    },
     {
       "title": "【ポケカ】楽天で抽選販売。30周年パックやスペシャルデッキセットMEGA、ハドウシーカーなど。応募期間は12月14日まで - ファミ通",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yODF3bkhzY2VMV3UwQUFyaVJRRmYzQVg3SzVJWDlwMkd0U0hnOGdYSmJzZFJLLTdLemQ1cDZvQmdPNTh5bGFTeExZWkdhNzRPblNzbnZQOA?oc=5",
@@ -18,7 +33,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-20T16:32:18.217669+00:00"
+      "collected_at": "2026-12-21T20:37:00.801400+00:00"
     },
     {
       "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど - ファミ通",
@@ -33,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-20T16:32:18.217669+00:00"
+      "collected_at": "2026-12-21T20:37:00.801400+00:00"
     },
     {
       "title": "【ワンピカード】楽天で抽選販売中。神の支配、ヒロインズエディションvol.2、世界最強の戦士、決戦の刻。12月14日までエントリー可能 - ファミ通",
@@ -48,7 +63,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-20T16:32:19.157108+00:00"
+      "collected_at": "2026-12-21T20:37:01.742180+00:00"
     },
     {
       "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
@@ -63,7 +78,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-20T16:32:19.157108+00:00"
+      "collected_at": "2026-12-21T20:37:01.742180+00:00"
     }
   ]
 }
