@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-25T18:06:43.231572+00:00",
+  "collected_at": "2026-12-26T17:09:34.487124+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 5,
+  "count": 3,
   "errors": [],
   "items": [
     {
@@ -18,7 +18,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "公式・店舗告知候補",
-      "collected_at": "2026-12-25T18:06:42.825777+00:00"
+      "collected_at": "2026-12-26T17:09:34.058898+00:00"
     },
     {
       "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど - ファミ通",
@@ -33,42 +33,12 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-25T18:06:41.177716+00:00"
-    },
-    {
-      "title": "エディオンの福袋「ポケモンカードスペシャルセット」が抽選販売中！30周年記念パックやストームエメラルダ入り、各35,800円・12月20日まで - Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zSGVQRVRtUl93MzdsQndDVVNIa0xZYlFLRUhjWktfZDRRQ0pKc2FzWTRhRFA3emV6V3Rr?oc=5",
-      "published": "2026-12-19T06:18:35+00:00",
-      "publisher": "Howl.link",
-      "query": "\"ポケモンカード\" \"抽選販売\" 受付",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-25T18:06:41.177716+00:00"
-    },
-    {
-      "title": "【ワンピカード】楽天で抽選販売中。神の支配、ヒロインズエディションvol.2、世界最強の戦士、決戦の刻。12月14日までエントリー可能 - ファミ通",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EbFVtTzVlQmdUNER4WUd2YTcwOUNKY251RmstZFYyaEpLaFlpclVwaFF0MTZxVlZ1b3ZaRzZIZ2U1NEJwSXhwd2ZDRVFHcVozc3Z0M0c4NA?oc=5",
-      "published": "2026-12-12T08:00:00+00:00",
-      "publisher": "ファミ通",
-      "query": "\"ワンピースカード\" \"抽選販売\" 受付",
-      "game": "onepiece",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-25T18:06:42.065104+00:00"
+      "collected_at": "2026-12-26T17:09:32.150235+00:00"
     },
     {
       "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HeGN0c3ZXd0prMFFXa19vbUhsUDhyZkl1M1k3Y3RCYXJNUlRCdFlmaXpyQlBBZGt3ZkhqQ0FGMWtDQm5laEttSjUyc0ZWb0NkanhmMw?oc=5",
-      "published": "2026-12-15T10:42:41+00:00",
+      "published": "2026-12-21T14:24:47+00:00",
       "publisher": "Gamereactor",
       "query": "\"ワンピースカード\" \"抽選販売\" 受付",
       "game": "onepiece",
@@ -78,7 +48,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-25T18:06:42.065104+00:00"
+      "collected_at": "2026-12-26T17:09:33.080177+00:00"
     }
   ]
 }
