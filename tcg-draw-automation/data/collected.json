@@ -1,25 +1,10 @@
 {
-  "collected_at": "2026-12-27T17:38:52.317588+00:00",
+  "collected_at": "2026-12-28T21:50:21.695831+00:00",
   "method": "Google News RSS; 14-day recency limit; roundup/result-title exclusion",
   "note": "まとめ記事・結果記事を除外し、最近の公式・店舗告知候補を優先します。RSSのタイトルだけでは現在の受付中・締切日・申込フォーム直リンクを確定できないため、未確認の候補は応募前にリンク先で確認してください。",
-  "count": 2,
+  "count": 1,
   "errors": [],
   "items": [
-    {
-      "title": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ - カードラボ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
-      "published": "2026-12-21T10:51:45+00:00",
-      "publisher": "カードラボ",
-      "query": "ポケカ 抽選 札幌 店舗",
-      "game": "pokemon",
-      "region_priority": "地域未確認",
-      "deadline": "未確認",
-      "announce": "未確認",
-      "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
-      "verification": "未確認：リンク先で現在の受付状況を確認",
-      "page_type": "公式・店舗告知候補",
-      "collected_at": "2026-12-27T17:38:51.941330+00:00"
-    },
     {
       "title": "ワンピースカード 通販ガイド【2026年】定価・抽選・相場 - Gamereactor",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HeGN0c3ZXd0prMFFXa19vbUhsUDhyZkl1M1k3Y3RCYXJNUlRCdFlmaXpyQlBBZGt3ZkhqQ0FGMWtDQm5laEttSjUyc0ZWb0NkanhmMw?oc=5",
@@ -33,7 +18,7 @@
       "requirements": "申込ページ・応募期間・本人確認・名義条件・購入期限をリンク先で要確認",
       "verification": "未確認：リンク先で現在の受付状況を確認",
       "page_type": "応募ページ未確認",
-      "collected_at": "2026-12-27T17:38:51.156199+00:00"
+      "collected_at": "2026-12-28T21:50:20.563015+00:00"
     }
   ]
 }
